@@ -6,7 +6,7 @@ import pandas as pd
 
 
 # New changes 
-
+# local change
 
 # Load the models from the files
 loaded_lr_model = joblib.load('./model/lr_model.joblib')
